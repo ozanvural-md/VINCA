@@ -15,7 +15,8 @@
 | HPO annotations | `phenotype.hpoa` release v2025-01-16; `genes_to_phenotype.txt` release v2026-06-23 (the original run used these two different releases) | 09, 14 |
 
 The preprint is Guez, Karczewski, Samocha et al., *Integrating 730,947 exome sequences with clinical
-literature improves gene discovery*, medRxiv 2026.03.23.26349081. Its code and data release is MIT
+literature improves gene discovery*, medRxiv 2026.03.23.26349081
+(<https://www.medrxiv.org/content/10.64898/2026.03.23.26349081v1>). Its code and data release is MIT
 licensed (ATGU). `scripts/build_thresholds.py` rebuilds the threshold table from it.
 
 Two environment files are provided:

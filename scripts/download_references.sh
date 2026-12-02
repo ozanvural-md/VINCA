@@ -5,7 +5,8 @@
 # Usage: bash scripts/download_references.sh <dest> [fasta|vepcache|gnomad|chain|hpo|all]   (default: all)
 #
 # Not downloaded here (place them by hand, see README):
-#   - preprint files (Guez, Karczewski, Samocha et al., medRxiv 2026.03.23.26349081):
+#   - preprint files (Guez, Karczewski, Samocha et al., medRxiv 2026.03.23.26349081;
+#       https://www.medrxiv.org/content/10.64898/2026.03.23.26349081v1):
 #       Figure_6/data/data_loeuf_v4_clean.xlsx  and  Supplementary Dataset 2 (media-2.tsv)
 #   - gnomAD v4.1 exomes: queried remotely by workflow/06_gnomad_v4_cohort.py, no download needed
 set -euo pipefail

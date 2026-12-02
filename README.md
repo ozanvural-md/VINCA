@@ -48,7 +48,8 @@ bash workflow/run_cohort.sh            # cohort: 05 ... 13, then 15 (HET truncat
 ```
 
 Reference data and versions are listed in [docs/versions.md](docs/versions.md);
-`scripts/download_references.sh` fetches them. The two preprint files are placed by hand.
+`scripts/download_references.sh` fetches them. The two preprint files are placed by hand; they come with the
+[preprint](https://www.medrxiv.org/content/10.64898/2026.03.23.26349081v1).
 
 Further documentation:
 - [docs/methods.md](docs/methods.md): every step and threshold
