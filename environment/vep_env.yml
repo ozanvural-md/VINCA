@@ -1,0 +1,16 @@
+# Minimal, portable environment for the VINCAS workflow (versions as used in the original run of this study).
+# conda env create -f environment/vep_env.yml && conda activate vep
+name: vep
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - ensembl-vep=116.0
+  - bcftools=1.23.1
+  - htslib=1.23.1
+  - python=3.12
+  - pytest
+  - pip
+  - pip:
+      - openpyxl==3.1.5
+      - pyliftover==0.4.1

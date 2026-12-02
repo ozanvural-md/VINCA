@@ -1,0 +1,30 @@
+##fileformat=VCFv4.2
+##reference=GRCh37
+##contig=<ID=1,length=249250621>
+##contig=<ID=2,length=243199373>
+##contig=<ID=6,length=171115067>
+##contig=<ID=7,length=159138663>
+##contig=<ID=8,length=146364022>
+##contig=<ID=12,length=133851895>
+##contig=<ID=20,length=63025520>
+##contig=<ID=X,length=155270560>
+##FILTER=<ID=PASS,Description="All filters passed">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read depth">
+##comment=SYNTHETIC: public ClinVar GRCh37 variants with invented genotypes. Not a real person.
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SYNTHETIC_FEMALE
+1	76190473	.	A	T	500	PASS	.	GT:AD:DP	1/1:0,35:35
+1	76194127	.	TAC	T	500	PASS	.	GT:AD:DP	1/1:0,35:35
+2	166152336	.	G	A	500	PASS	.	GT:AD:DP	0/1:20,18:38
+2	200137074	.	C	A	500	PASS	.	GT:AD:DP	0/1:20,18:38
+6	157099823	.	C	T	500	PASS	.	GT:AD:DP	0/1:20,18:38
+7	117120152	.	C	T	500	PASS	.	GT:AD:DP	1/1:0,35:35
+8	61654016	.	CTT	C	500	PASS	.	GT:AD:DP	0/1:20,18:38
+12	49415846	.	G	A	500	PASS	.	GT:AD:DP	0/1:20,18:38
+12	49415909	.	T	C	500	PASS	.	GT:AD:DP	0/1:20,18:38
+12	103234222	.	A	T	500	PASS	.	GT:AD:DP	1/1:0,35:35
+20	62038469	.	G	A	500	PASS	.	GT:AD:DP	0/1:20,18:38
+X	31165463	.	TC	T	500	PASS	.	GT:AD:DP	0/1:20,18:38
+X	31198554	.	C	T	500	PASS	.	GT:AD:DP	0/1:20,18:38
+X	38212016	.	C	T	500	PASS	.	GT:AD:DP	0/1:20,18:38

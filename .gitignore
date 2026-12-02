@@ -1,0 +1,30 @@
+# Local configuration (real paths) - never commit
+config/config.sh
+# Patient data and every derived file - never commit
+*.vcf
+*.vcf.gz
+*.bgz
+*.tbi
+*.bam
+*.cram
+*.xlsx
+*.xls
+*.pkl
+*.docx
+*.log
+*.meta
+out/
+prepped/
+vincas_out*/
+review/
+logs/
+examples/run/
+# the synthetic example VCFs are the only VCFs allowed
+!examples/synthetic_female.vcf
+!examples/synthetic_male.vcf
+# Python / OS clutter
+__pycache__/
+*.pyc
+.DS_Store
+._*
+.pytest_cache/

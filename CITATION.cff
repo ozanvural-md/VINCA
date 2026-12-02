@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the VINCA article (in preparation)."
+title: "VINCA: re-annotation of clinical exome VCFs (truncating variants)"
+version: 0.1.0
+license: MIT
+# TODO before release: author list, ORCID, affiliation, repository URL, DOI (Zenodo)
+authors:
+  - name: "VINCA study authors"
