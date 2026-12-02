@@ -3,6 +3,28 @@ message: "If you use this software, please cite the VINCA article (in preparatio
 title: "VINCA: re-annotation of clinical exome VCFs (truncating variants)"
 version: 0.1.0
 license: MIT
-# TODO before release: author list, ORCID, affiliation, repository URL, DOI (Zenodo)
+repository-code: "https://github.com/ozanvural-md/VINCA"
+# TODO before release: DOI (Zenodo)
 authors:
-  - name: "VINCA study authors"
+  - family-names: "Duzenli"
+    given-names: "Tarik"
+    orcid: "https://orcid.org/0000-0002-3651-9467"
+    affiliation: "Gazi University, Department of Medical Genetics"
+  - family-names: "Vural"
+    given-names: "Ozan"
+    orcid: "https://orcid.org/0009-0009-1420-9263"
+    affiliation: "Gazi University, Department of Medical Genetics"
+  - family-names: "Babazade"
+    given-names: "Ali"
+    orcid: "https://orcid.org/0009-0004-4473-3932"
+    affiliation: "Gazi University, Department of Medical Genetics"
+  - family-names: "Dolaş"
+    given-names: "Yarkın"
+    orcid: "https://orcid.org/0000-0002-2467-5569"
+  - family-names: "Furtana"
+    given-names: "Ceren"
+    orcid: "https://orcid.org/0009-0003-1799-235X"
+    affiliation: "Gazi University, Department of Medical Genetics"
+  - family-names: "Ergun"
+    given-names: "Mehmet Ali"
+    orcid: "https://orcid.org/0000-0001-9696-0433"
